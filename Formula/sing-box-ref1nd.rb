@@ -2,7 +2,7 @@
 class SingBoxRef1nd < Formula
   desc "Universal proxy platform (reF1nd build)"
   homepage "https://github.com/reF1nd/sing-box-releases"
-  version "1.15.0-alpha.16-reF1nd"
+  version "1.15.0-alpha.17-reF1nd"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -13,25 +13,25 @@ class SingBoxRef1nd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd/sing-box-1.15.0-alpha.16-reF1nd-darwin-arm64.tar.gz"
-      sha256 "718e5a6447b2a1765ee7dc39275a4bf2bd03e90f307489350a9aedd45faa8e74"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-darwin-arm64.tar.gz"
+      sha256 "8da53c0bb31a028bda4804f0fccb9c4c0e8dd0ef7148e43b8dc77fc42f51f5cc"
     end
 
     on_intel do
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd/sing-box-1.15.0-alpha.16-reF1nd-darwin-amd64.tar.gz"
-      sha256 "c4d885e028c50bc65eb3b11602170b92421856dcfd72fa838592b392add66a8a"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-darwin-amd64.tar.gz"
+      sha256 "dc8c28d1808532560d1e29adf33676ed798c927c30753f6282f797cf33020cb0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd/sing-box-1.15.0-alpha.16-reF1nd-linux-arm64-glibc.tar.gz"
-      sha256 "2558e4f83ee558315979ca4ed8511ec5400e23cd80391dbdd879ac29ab20220f"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-linux-arm64-glibc.tar.gz"
+      sha256 "e78772c8dfdcb6c398ee695ea3f29efc516a8904f223cada29b2ab7a7582abfb"
     end
 
     on_intel do
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd/sing-box-1.15.0-alpha.16-reF1nd-linux-amd64-glibc.tar.gz"
-      sha256 "80f272093c7dd4881014c7170603355c6ca4fbb96b56a638c7af1fb6b3b96099"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-linux-amd64-glibc.tar.gz"
+      sha256 "e8078398ff6bc8fa6353565a1518aa6f40efc0fa2a32742e90853f5d139ea16e"
     end
   end
 
