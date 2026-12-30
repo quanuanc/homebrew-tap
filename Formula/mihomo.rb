@@ -2,9 +2,9 @@
 class Mihomo < Formula
   desc "Rule-based proxy with Smart Groups (built from source)"
   homepage "https://github.com/vernesong/mihomo"
-  url "https://github.com/vernesong/mihomo/archive/15d3fbb6145a21f24d2b645a62c7214584b11e66.tar.gz"
-  version "2026.12.23.062950"
-  sha256 "053ed7ce73e404de54367524077ee7fb69b8d3f7fa2838740ee139d7161fbeeb"
+  url "https://github.com/vernesong/mihomo/archive/ff00ee37a35b7ce981aea7c9f15a5711369cda12.tar.gz"
+  version "2026.12.30.195225"
+  sha256 "849d57f437b2db898c016bd92461e04262b0d33e34468667af777e6cb530182c"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -25,7 +25,7 @@ class Mihomo < Formula
     ENV["GOPROXY"] = "off"
     ENV["GOSUMDB"] = "off"
     ldflags = %W[
-      -X=github.com/metacubex/mihomo/constant.Version=alpha-smart-15d3fbb
+      -X=github.com/metacubex/mihomo/constant.Version=alpha-smart-ff00ee3
       -X=github.com/metacubex/mihomo/constant.BuildTime=#{time.iso8601}
       -B=gobuildid
     ]
@@ -51,7 +51,7 @@ class Mihomo < Formula
   end
 
   test do
-    assert_match "alpha-smart-15d3fbb", shell_output("#{bin}/mihomo -v")
+    assert_match "alpha-smart-ff00ee3", shell_output("#{bin}/mihomo -v")
     assert_match "LC_UUID", shell_output("/usr/bin/otool -l #{bin}/mihomo")
 
     (testpath/"config.yaml").write <<~YAML
